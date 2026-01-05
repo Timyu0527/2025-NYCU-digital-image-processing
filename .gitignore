@@ -1,0 +1,8 @@
+*.zip
+*.mp4
+.python-version
+code/
+venv/
+.env/
+*.csv
+hugging_face.txt
